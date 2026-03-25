@@ -1,0 +1,5 @@
+{
+  "name": "StreamMaster Pro",
+  "description": "A professional web-based dashboard to stream video links to YouTube using FFmpeg.",
+  "requestFramePermissions": []
+}
